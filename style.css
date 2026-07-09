@@ -3,21 +3,18 @@ max-width: 100%;
 padding: 0;
 margin: 0;  
 }
-
-
 .hero-section {
   background-color: #49bbbd;
-  height: 1000px;
   margin-top: -35px;
   clip-path: ellipse(160% 80% at 50% 0%);
-  height: 1100px;
+  height: 1440px;
   max-width: 100%;
   padding: 0px;
-
   /* background-color: #49bbbd; */
 
 }
 .header {
+  max-width: 100%;
   padding-top: 80px;
   display: flex;
   /* flex-direction: column; */
@@ -28,12 +25,13 @@ margin: 0;
   padding: 10px 20px;
 }
 .body {
-  padding-right: -10px;
+  max-width: 100%;
+  padding: 0;
+  margin: 0;
   font-family: poppins;
-  padding: auto;
   border-radius: 100%;
   clip-path: ellipse(80% 100% at 50% 0%);
-  color: rgb(255, 255, 255);
+  color: rgb(184, 23, 23);
  
 }
 .home1 {
@@ -64,10 +62,10 @@ margin: 0;
   background-color: rgba(255, 255, 255, 0.5);
 }
 .logo {
+  width: 100px;
   margin-left: 85px;
   margin-top: 20px;
 }
-
 .logandsign {
   margin-top: 10px;
   font-size: 18px;
@@ -105,8 +103,8 @@ margin: 0;
   margin-top: 90px;
   font-family: poppins;
 }
-
 .join {
+  margin-top: 15px;
   border: none;
   border-radius: 50px;
   width: 180px;
@@ -126,7 +124,6 @@ margin: 0;
   background-color: rgba(255, 255, 255, 0.5);
   transform: scale(1.5);
 }
-
 .jointext {
   color: white;
   font-size: 24px;
@@ -137,46 +134,52 @@ margin: 0;
   gap: 10px;
 }
 .play {
+  width: 140px;
   display: flex;
   align-items: center;
   font-family: poppins;
   color: white;
   display: flex;
-  margin-top: -90px;
-  margin-left: 280px;
+  margin-top: -100px;
+  margin-left: 260px;
   transition: transform 0.2s;
   gap: 15px;
 }
 .text {
   margin-left: 410px;
-  margin-top: -115px;
+  margin-top: -150px;
   flex-basis: 100%;
 }
-
 .girl {
   display: flex;
   margin-top: -580px;
   margin-left: 775px;
+  width: 590px;
 }
 .img1 {
   display: flex;
   height: 25px;
   width: 50px;
   transition: transform 0.2s;
+  position: relative;
 }
 .assigned {
   height: 0px;
   display: flex;
   transition: transform 0.2s;
+  /* position: relative; */
   margin-left: 700px;
   margin-top: -566px;
+  width: 230px;
 }
 .assigned:hover {
   transform: scale(1.5);
 }
 .meeting {
+  width: 330px;
   display: flex;
   margin-top: 250px;
+  /* position: relative; */
   margin-left: 690px;
   transition: transform 0.2s;
 }
@@ -195,10 +198,118 @@ margin: 0;
 .four {
   margin-top: 100px;
 }
+@media screen and (max-width: 1440px)  {
+    .body{
+        max-width: 100%;
+        padding: 0;
+       
+    }
+.hero-section{
+    max-width: 100%;
+    background-color: #49bbbd;
+    padding: 20px;
+    height:1540px;
+    /* background-color: black; */
+  }
+  .home1 {
+    display: flex;
+    align-items: center;
+    row-gap: 10px;
+    flex-direction: row;
+    /* display: grid; */
+    /* align-items: row;
+    align-items: horizontal; */
+    font-size: 24px;
+    margin-top: 50px;
+  }
+  .logandsign {
+    display: flex;
+    align-items: center;
+    margin-right: -1000px;
+    margin-top: 300px;
+  }
+  .log{
+    display: flex;
+    align-items: center;
+    margin-left: 200px;
+    margin-top: 40px;
+    font-size: 48px; 
+  }
+  .sign{
+    display: flex;
+    align-items: center;
+    margin-left: 200px;
+    margin-top: 40px;
+  }
+  .para {
+    display: flex;
+    align-items: center;
+    margin-left: 60px;
+    margin-top: 80px;
+  }
+  .subpara {
+    display: flex;
+    align-items: center;
+    margin-left: 60px;
+    margin-top: 80px;
+  }
+  .join{
+    display: flex;
+    align-items: center;
+    margin-left: 650px;
+    margin-top: -200px;
+  }
+  .play {
+    display: flex;
+    align-items: center;
+    margin-left: 820px;
+  }
+  .text {
+    display: flex;
+    align-items: center;
+    margin-left: 950px;
+  }
+  
+  .girl {
+    display: flex;
+    align-items: center;
+    margin-left: 300px;
+    margin-top: 50px;
+  }
+  .message {
+    display: flex;
+    align-items: center;
+    margin-left: 640px;
+    margin-top: -280px;
+  }
+  .assigned {
+    display: flex;
+    align-items: center;
+    margin-left: 200px;
+    margin-top: -540px;
+  
+}
+.meeting {
+    display: flex;
+    align-items: center;
+    margin-left: 200px;
+    margin-top: 250px;
+  }
+  .jointext {
+    display: flex;
+    align-items: center;
+    margin-right: -50px;
+    margin-left: 60px;
+    margin-top: -20px;
+  }
 
-
-
-@media (max-width: 1199px) and (min-width: 1024px) {
+}
+@media screen and (max-width: 1199px)  {
+    .body{
+        max-width: 100%;
+        padding: 0;
+       
+    }
 .hero-section{
     max-width: 100%;
     background-color: #49bbbd;
@@ -298,13 +409,16 @@ margin: 0;
     margin-top: 30px;
   }
 
- }
-@media (max-width: 1023px) and (min-width: 992px) { 
+}
+@media screen and (max-width: 1023px)  {
+    .body{
+        max-width: 100%;
+        padding: 0;
+    } 
 .hero-section{
   max-width: 100%;
-  height: 400vh;
+  height: 300vh;
   clip-path: ellipse(150% 50% at 50% 0%);
-  
   }
   .home1 {
     display: flex;
@@ -408,12 +522,12 @@ margin: 0;
   }
 
 }
- @media (max-width: 991px) and (min-width: 768px) { 
+@media screen and (max-width: 991px) { 
 .body{
   margin: 0;
   padding: 0;
   width: 100%;
-  overflow-x: hidden;
+;
 }
 
 
@@ -524,11 +638,17 @@ margin: 0;
     margin-top: 30px;
   }
 
- }
-@media (max-width: 767px) and (min-width: 685px) { 
+}
+@media screen and (max-width: 897px)  { 
+    .body{
+        max-width: 100%;
+     
+        padding: 0;
+       
+    }
   .hero-section {
-    /* width: 200%; */
-    /* padding: 20px; */
+    width: 100%;
+    padding: 0px;
     height: 3630px;
     clip-path: ellipse(150% 50% at 50% 0%);
     /* background-color: black; */
@@ -604,14 +724,19 @@ margin: 0;
     margin-top: 30px;
   }
 }
-
-@media (max-width: 684px) and (min-width: 568px) { 
+@media screen and (max-width: 767px)  { 
+    .body{
+        max-width: 100%;
+     
+        padding: 0;
+       
+    }
   .hero-section {
-    max-width: 100%;
+    width: 100%;
     padding: 0px;
     height: 3630px;
-    clip-path: ellipse(170% 30% at 40 % 0%);
-    background-color: black;
+    clip-path: ellipse(150% 50% at 50% 0%);
+    /* background-color: black; */
   }
   .home1 {
     display: flex;
@@ -683,58 +808,279 @@ margin: 0;
     margin-left: 60px;
     margin-top: 30px;
   }
-
-
+}
+@media screen and (max-width: 684px)  { 
+    .body{
+        max-width:100%;
+      
+        padding: 0;
+       
+    }
+    .hero-section {
+    max-width: 100%;
+    padding: 0px;
+    height: 6100px;
+    clip-path: ellipse(160% 30% at 50% 0%);
+    /* background-color: black; */
+  }
+  .home1 {
+    display: flex;
+    align-items: center;
+    display: grid;
+    align-items: column;
+    vertical-align: middle;
+    font-size: 24px;
+    margin-top: 150px;
+  }
+  .logandsign {
+    display: flex;
+    align-items: center;
+    margin-right: -50px;
+  }
+  .para {
+    display: flex;
+    align-items: center;
+    margin-left: 60px;
+    margin-top: 400px;
+  }
+  .subpara {
+    display: flex;
+    align-items: center;
+    margin-left: 60px;
+    margin-top: 80px;
+  }
+  .join{
+    display: flex;
+    align-items: center;
+    margin-left: 60px;
+    margin-top: 40px;
+  }
+  .play {
+    display: flex;
+    align-items: center;
+    margin-left: 250px;
+  }
+  
+  .girl {
+    display: flex;
+    padding-right: 0px;
+    align-items: center;
+    margin-left: 100px;
+    margin-top: 50px;
+  }
+  .message {
+    display: flex;
+    align-items: center;
+    margin-left: 430px;
+    margin-top: -280px;
+  }
+  .assigned {
+    display: flex;
+    align-items: center;
+    margin-left: 15px;
+    margin-top: -540px;
+  
+}
+.meeting {
+    display: flex;
+    align-items: center;
+    margin-left: 10px;
+    margin-top: 250px;
+  }
+  .jointext {
+    display: flex;
+    align-items: center;
+    margin-left: 60px;
+    margin-top: 30px;
+  }
+}
+@media screen and (max-width: 567px)  {
+ .body{
+     margin: 0;
+     max-width: 100%;
+    
+    padding: 0;
+  
+    }
+    .hero-section {
+    max-width: 100%;
+    padding: 0px;
+    height: 6100px;
+    clip-path: ellipse(170% 30% at 50% 0%);
+    /* background-color: rgb(162, 28, 149); */
+  }
+  .home1 {
+    display: flex;
+    align-items: center;
+    display: grid;
+    align-items: column;
+    vertical-align: middle;
+    font-size: 24px;
+    margin-top: 150px;
+  }
+  .logandsign {
+    margin-left: 150px;
+    display: flex;
+    align-items: center;
+    margin-right: -50px;
+  }
+  .para {
+    display: flex;
+    align-items: center;
+    margin-left: 60px;
+    margin-top: 400px;
+  }
+  .subpara {
+    display: flex;
+    align-items: center;
+    margin-left: 60px;
+    margin-top: 80px;
+  }
+  .join{
+    display: flex;
+    align-items: center;
+    margin-left: 60px;
+    margin-top: 40px;
+  }
+  .play {
+    display: flex;
+    align-items: center;
+    margin-left: 250px;
+  }
+  
+  .girl {
+    width: 390px;
+    height: auto;
+    display: flex;
+    padding-right: 0px;
+    align-items: center;
+    margin-left: 0px;
+    margin-top: 50px;
+  }
+  .message {
+     width: 90px;
+    height: auto;
+    display: flex;
+    align-items: center;
+    margin-left: 290px;
+    margin-top: -320px;
+  }
+  .assigned {
+     width: 90px;
+    height: auto;
+    display: flex;
+    align-items: center;
+    margin-left: 10px;
+    margin-top: -520px;
+  
+}
+.meeting {
+     width: 300px;
+    height: auto;
+    display: flex;
+    align-items: center;
+    margin-left: 10px;
+    margin-top: 150px;
+  }
+  .jointext {
+    display: flex;
+    align-items: center;
+    margin-left: 60px;
+    margin-top: 30px;
+  }
+}
+@media screen and (max-width: 479px)  {
+ .body{
+        width: 100%;
+        padding: 0;
+      
+    }
+    .hero-section {
+    max-width: 100%;
+    /* padding: 0px; */
+    height: 6100px;
+    clip-path: ellipse(170% 30% at 50% 0%);
+    /* background-color: rgb(162, 28, 149); */
+  }
+  .home1 {
+    display: flex;
+    align-items: center;
+    display: grid;
+    align-items: column;
+    vertical-align: middle;
+    font-size: 24px;
+    margin-top: 150px;
+  }
+  .logandsign {
+    margin-left: 150px;
+    display: flex;
+    align-items: center;
+    margin-right: -50px;
+  }
+  .para {
+    display: flex;
+    align-items: center;
+    margin-left: 60px;
+    margin-top: 00px;
+  }
+  .subpara {
+    display: flex;
+    align-items: center;
+    margin-left: 60px;
+    margin-top: 80px;
+  }
+  .join{
+    display: flex;
+    align-items: center;
+    margin-left: 60px;
+    margin-top: 40px;
+  }
+  .play {
+    display: flex;
+    align-items: center;
+    margin-left: 250px;
+  }
+  
+  .girl {
+    width: 0px;
+    height: auto;
+    display: flex;
+    padding-right: 0px;
+    align-items: center;
+    margin-left: 0px;
+    margin-top: 50px;
+  }
+  .message {
+     width: 20px;
+    height: auto;
+    display: flex;
+    align-items: center;
+    margin-left: 290px;
+    margin-top: -320px;
+  }
+  .assigned {
+     width: 10px;
+    height: auto;
+    display: flex;
+    align-items: center;
+    margin-left: 10px;
+    margin-top: -520px;
+  
+}
+.meeting {
+     width: 10px;
+    height: auto;
+    display: flex;
+    align-items: center;
+    margin-left: 10px;
+    margin-top: 150px;
+  }
+  .jointext {
+    display: flex;
+    align-items: center;
+    margin-left: 60px;
+    margin-top: 30px;
+  }
 
 }
 
-
-
-
-
-
-/* .container{
-        padding-top: 0px;
-         height: 1000vh;
-       border-radius: 10px; 
-        padding: 15px;
-        margin: 10px;
-        margin-right: -180px;
-        margin-left: 180px;
-        align-items: right;
-        border: none;
-        height: 800%;
-        width: 80%;
-        display: flex;
-        height: 80vh;
-        flex-wrap: wrap;
-        justify-content: space-between 80px;
-        align-content: center;
-        flex-direction: column;
-        row-gap: 0px;
-        column-gap: 0px;
-        gap: 60px; */
-/* flex-flow: row wrap; */
-/* row-gap: 0px; */
-/* position: absolute; */
-/* z-index: 10px; */
-/* align-items: center; */
-/* grid */
-/* display: grid;
-       grid-template-columns:  repeat(5, 1fr);
-       grid-template-rows: repeat(2, 1fr);
-       /* grid-template-columns:  200px [1nd] 200px [2rd] 200px [3rd] 200px [4th] 200px [5th]; */
-/* grid-template-rows: 200px [1nd] 200px [2rd] 200px [3rd]; */
-/* row-gap: 0px;
-          column-gap: 0px; */
-/* justify-items: center; */
-/* align-items: center; */
-/* place-content: top;
-          place-items: left; */
-/* grid-template-areas: main main start */
-/* side side side */
-/* nav start nav; */
-
-/* flex-shrink: 2; */
-
-/* media absolute  */
